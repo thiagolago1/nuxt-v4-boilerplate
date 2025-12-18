@@ -1,0 +1,35 @@
+{
+  "welcome": {
+    "title": "Bem-vindo ao Nuxt 4 Professional Boilerplate",
+    "subtitle": "Um template inicial pronto para produção com as melhores práticas"
+  },
+  "navigation": {
+    "home": "Início",
+    "about": "Sobre",
+    "dashboard": "Painel",
+    "back": "Voltar ao Início"
+  },
+  "about": {
+    "title": "Sobre Este Boilerplate",
+    "description": "Este é um boilerplate profissional do Nuxt 4 com TypeScript, Tailwind CSS, Pinia, ESLint, Prettier, Vitest e suporte à internacionalização. Segue as melhores práticas e padrões de desenvolvimento modernos."
+  },
+  "cats": {
+    "title": "Demo de API Pública - Cats as a Service",
+    "description": "Esta é uma demonstração de integração com API usando a API pública Cataas",
+    "loading": "Carregando gatos...",
+    "error": "Falha ao carregar os gatos",
+    "retry": "Tentar Novamente",
+    "showing": "Mostrando",
+    "cats": "gatos",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "image": "Imagem",
+    "id": "ID",
+    "tags": "Tags",
+    "size": "Tamanho",
+    "createdAt": "Criado em",
+    "noTags": "Sem tags",
+    "noCats": "Nenhum gato encontrado"
+  }
+}
+
